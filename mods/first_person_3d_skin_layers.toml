@@ -48,7 +48,6 @@ source = "https://github.com/Thijs226/first-person-3d-skin-layers"
 icon = "icons/first_person_3d_skin_layers.png"
 categories = ["utility"]
 tags = ["skin", "3d", "first-person", "cosmetic"]
-key = "RWT7qQv4xPQCTzBuLf5AlpWETAyePMdOE/yvYRKshGtO4MdIoblat1Eg"
 
 [[versions]]
 version = "0.2.2"
@@ -56,4 +55,12 @@ published = "2027-01-01"
 game = "26.4.1"
 file = "first_person_3d_skin_layers-0.2.2.hmod"
 sha256 = "3a228d8af6fa2733c2d9a228d741610095bc410b2c4571f3480f165450167546"
-changelog = "Initial release. Updated pin to Nightly 0632bb9 (2027-01-01). Independent 3D skin layers for third person and first-person arm, with toggles in Skin Customization."
+changelog = "Updated pin to Nightly 0632bb9 (2027-01-01). Independent 3D skin layers for third person and first-person arm, with toggles in Skin Customization."
+
+[[versions]]
+version = "0.2.1"
+published = "2026-12-30"
+game = "26.4.1"
+file = "first_person_3d_skin_layers.hmod"
+sha256 = "091afb83d1c4e582509cbbf47003d2486b17408d276d60446f397172bfab57b5"
+changelog = "Fixed 3D skin layers poking through worn armor: slab walls anchor flush to the inner body surface and extrusion stays inside armor and worn-head envelopes at every depth setting, with 3D detail preserved on uncovered areas and first-person arms."
